@@ -2,3 +2,6 @@
 *.tmp
 Thumbs.db
 desktop.ini
+
+# Copias de seguridad locales: NUNCA al repositorio (lo engordan y GitHub tiene tope)
+_backups/
