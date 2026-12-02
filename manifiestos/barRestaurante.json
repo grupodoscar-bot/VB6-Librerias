@@ -1,7 +1,7 @@
 {
     "Programa":  "barRestaurante",
     "Exe":  "barrestaurante.exe",
-    "Generado":  "2026-11-25 16:08:02",
+    "Generado":  "2026-12-02 13:08:04",
     "Librerias":  [
                       {
                           "Nombre":  "DAO 3.6 (motor de BD)",
