@@ -1,7 +1,7 @@
 {
     "Programa":  "cristaleria",
     "Exe":  "cristal.exe",
-    "Generado":  "2026-12-02 13:18:46",
+    "Generado":  "2026-12-18 14:41:52",
     "Librerias":  [
                       {
                           "Nombre":  "DAO 3.6 (motor de BD)",
