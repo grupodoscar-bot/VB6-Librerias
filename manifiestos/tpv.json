@@ -1,7 +1,7 @@
 {
     "Programa":  "tpv",
     "Exe":  "tpv.exe",
-    "Generado":  "2026-12-02 12:45:54",
+    "Generado":  "2026-12-18 14:17:53",
     "Librerias":  [
                       {
                           "Nombre":  "DAO 3.6 (motor de BD)",
